@@ -1,0 +1,145 @@
+{
+  "name": "Text Doodles",
+  "slug": "textdoodles",
+  "version": 1,
+  "description": "Heading marked up with hand-drawn doodle annotations \u2014 circle one word, scribble under another, arrow into a third. Reads like a designer's notebook.",
+  "dependencies": [],
+  "authorName": "@ybouane",
+  "authorUrl": "https://x.com/ybouane",
+  "tags": [
+    "doodle",
+    "annotation",
+    "typography"
+  ],
+  "category": "Typography",
+  "featured": false,
+  "dateCreated": 1781222400000,
+  "poster": "/images/heroes/textdoodles.png",
+  "install": {
+    "package": "@crazygl/hero-textdoodles"
+  },
+  "config": {
+    "managedWidth": true,
+    "innerWidth": 1200,
+    "managedHeight": true,
+    "defaultHeight": 720,
+    "styleInheritance": "none",
+    "usesCanvas": false,
+    "usesWebGL": false,
+    "usesThree": false,
+    "pointerTracking": false,
+    "resizeTracking": true,
+    "scrollTracking": false,
+    "supportsImages": false,
+    "supportsTransparency": true,
+    "interactive": false,
+    "supportsFontCustomization": true,
+    "interactivityModes": [
+      "none"
+    ],
+    "interactivity": "none"
+  },
+  "customizer": {
+    "sections": [
+      {
+        "label": "Content",
+        "fields": [
+          {
+            "id": "before",
+            "label": "Before keywords",
+            "type": "text",
+            "default": "We ship"
+          },
+          {
+            "id": "wordA",
+            "label": "Highlighted word",
+            "type": "text",
+            "default": "premium"
+          },
+          {
+            "id": "middle",
+            "label": "Middle text",
+            "type": "text",
+            "default": "design with a"
+          },
+          {
+            "id": "wordB",
+            "label": "Underlined word",
+            "type": "text",
+            "default": "smile"
+          },
+          {
+            "id": "after",
+            "label": "After keywords",
+            "type": "text",
+            "default": "."
+          }
+        ]
+      },
+      {
+        "label": "Doodles",
+        "fields": [
+          {
+            "id": "doodleColor",
+            "label": "Doodle colour",
+            "type": "color",
+            "default": "#ffd86b"
+          }
+        ]
+      },
+      {
+        "label": "Typography",
+        "fields": [
+          {
+            "id": "textColor",
+            "label": "Text colour",
+            "type": "color",
+            "default": "#ffffff"
+          },
+          {
+            "id": "fontSize",
+            "label": "Font size",
+            "type": "slider",
+            "default": 88,
+            "min": 20,
+            "max": 200,
+            "step": 1,
+            "unit": "px"
+          },
+          {
+            "id": "headingFontFamily",
+            "label": "Font",
+            "type": "font",
+            "default": "Caveat"
+          },
+          {
+            "id": "headingFontWeight",
+            "label": "Weight",
+            "type": "slider",
+            "default": 500,
+            "min": 100,
+            "max": 900,
+            "step": 100
+          }
+        ]
+      },
+      {
+        "label": "Backdrop",
+        "fields": [
+          {
+            "id": "transparentBackground",
+            "label": "Transparent background",
+            "type": "toggle",
+            "default": false
+          },
+          {
+            "id": "bgColor",
+            "label": "Background",
+            "type": "color",
+            "default": "#0a0c14"
+          }
+        ]
+      }
+    ]
+  }
+}

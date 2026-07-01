@@ -1,0 +1,6 @@
+crazygl-hero[data-crazygl="textdoodles"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="textdoodles"] .crazygl-tdo-h { line-height: 1.2; letter-spacing: -0.01em; text-align: center; max-width: 96%; }
+crazygl-hero[data-crazygl="textdoodles"] .crazygl-tdo-circled { position: relative; display: inline-block; padding: 0 0.2em; }
+crazygl-hero[data-crazygl="textdoodles"] .crazygl-tdo-circle { position: absolute; inset: -20% -10%; width: 120%; height: 140%; pointer-events: none; }
+crazygl-hero[data-crazygl="textdoodles"] .crazygl-tdo-underlined { position: relative; display: inline-block; padding-bottom: 6px; }
+crazygl-hero[data-crazygl="textdoodles"] .crazygl-tdo-underline { position: absolute; left: 0; right: 0; bottom: -8px; width: 100%; height: 18px; pointer-events: none; }
